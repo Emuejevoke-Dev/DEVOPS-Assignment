@@ -1,0 +1,78 @@
+-
+
+**Title: Linux Basics – Week 1 Report**
+
+**Name:** Emuejevoke Yavbieri
+**Topic:** Ubuntu & Basic Linux Concepts
+
+---
+
+### 1. Three ways to install or use Ubuntu
+
+1. **Dual Boot Installation**
+   Ubuntu is installed alongside Windows on the same computer. You choose which OS to use when the system starts.
+
+2. **Virtual Machine (VM)**
+   Ubuntu runs inside software like VirtualBox or VMware while Windows is still running.
+
+3. **Live USB / Full Installation**
+   Ubuntu can be run directly from a USB drive or installed as the main operating system replacing Windows.
+
+---
+
+### 2. Difference between /home and /etc
+
+* **/home**
+  Contains personal files for users such as documents, downloads, pictures, and settings.
+  Example: `/home/student`
+
+* **/etc**
+  Contains system configuration files used by the operating system and services.
+  Only administrators should modify files here.
+
+**Summary:**
+`/home` = user data
+`/etc` = system configuration
+
+---
+
+### 3. How to create, view, and edit a file in Linux
+
+#### Create a file:
+
+```bash
+touch file.txt
+```
+
+#### View a file:
+
+```bash
+cat file.txt
+```
+
+or
+
+```bash
+less file.txt
+```
+
+#### Edit a file:
+
+```bash
+nano file.txt
+```
+
+or
+
+```bash
+vim file.txt
+```
+
+Save in nano:
+Press `CTRL + O`, then `Enter`, then `CTRL + X`
+
+---
+
+
+
+
